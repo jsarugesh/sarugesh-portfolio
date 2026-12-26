@@ -3163,3 +3163,61 @@ html {
         margin-top: 6px;
     }
 }
+/* ========================================
+   NEW PHOTO GIF AVATAR
+   Append this section to the END of your existing style.css
+======================================== */
+
+.character-container.gif-character-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0;
+    overflow: visible;
+}
+
+.sarugesh-portfolio-gif {
+    display: block;
+    width: min(100%, 480px);
+    max-width: 100%;
+    height: auto;
+    max-height: 560px;
+    object-fit: contain;
+    border-radius: 18px;
+    filter: drop-shadow(0 0 22px rgba(0, 170, 255, 0.22));
+}
+
+@media (max-width: 1000px) {
+    .character-container.gif-character-container {
+        min-height: 0;
+        height: auto;
+        margin: 10px auto 20px;
+    }
+
+    .sarugesh-portfolio-gif {
+        width: min(100%, 430px);
+        max-height: 500px;
+    }
+}
+
+@media (max-width: 700px) {
+    .character-container.gif-character-container {
+        min-height: 0;
+        height: auto;
+        padding: 0;
+        margin: 8px auto 20px;
+        align-items: center;
+    }
+
+    .sarugesh-portfolio-gif {
+        width: min(100%, 360px);
+        max-height: 430px;
+        border-radius: 14px;
+    }
+}
+

@@ -564,3 +564,48 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+// AUDIO AND VIDEO SYNCHRONIZATION
+
+const talkButton = document.getElementById("talkButton");
+const introAudio = document.getElementById("introAudio");
+const portfolioVideo = document.getElementById("portfolioVideo");
+
+if (talkButton && introAudio && portfolioVideo) {
+
+    // Start both together
+    talkButton.addEventListener("click", async () => {
+
+        if (introAudio.paused) {
+            try {
+                introAudio.currentTime = 0;
+                portfolioVideo.currentTime = 0;
+
+                await portfolioVideo.play();
+                await introAudio.play();
+
+                talkButton.textContent = "⏸ Pause Voice";
+
+            } catch (error) {
+                introAudio.pause();
+                portfolioVideo.pause();
+
+                talkButton.textContent = "🔊 Talk to Me";
+                console.error("Playback error:", error);
+            }
+
+        } else {
+            introAudio.pause();
+            portfolioVideo.pause();
+
+            talkButton.textContent = "🔊 Talk to Me";
+        }
+    });
+
+    // Stop video when audio ends
+    introAudio.addEventListener("ended", () => {
+        portfolioVideo.pause();
+        portfolioVideo.currentTime = 0;
+
+        talkButton.textContent = "🔊 Talk to Me";
+    });
+}

@@ -123,18 +123,31 @@
         <!-- ANIMATED PHOTO GIF -->
 
         <div class="character-container gif-character-container">
-            <img
-                src="images/sarugesh-portfolio-lipsync.gif"
-                alt="Sarugesh welcoming visitors to his interactive portfolio"
-                class="sarugesh-portfolio-gif"
-                loading="eager"
-                fetchpriority="high"
-            >
+          <video
+    id="portfolioVideo"
+    class="sarugesh-portfolio-gif"
+    muted
+    playsinline
+    preload="auto"
+    loop
+    poster="images/sarugesh-portfolio-lipsync.gif"
+>
+    <source src="images/sarugesh-portfolio-lipsync.mp4" type="video/mp4">
+</video>
         </div>
 
         <div class="scroll-indicator">
     <span>Scroll to explore</span>
     <div class="scroll-arrow">↓</div>
+</div>
+<div class="voice-controls">
+    <button id="talkButton" type="button">
+        🔊 Talk to Me
+    </button>
+
+    <audio id="introAudio" preload="auto">
+        <source src="audio/intro.mp3" type="audio/mpeg">
+    </audio>
 </div>
 
     </section>

@@ -3220,4 +3220,283 @@ html {
         border-radius: 14px;
     }
 }
+.voice-controls {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#talkButton {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    background: #6c63ff;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#talkButton:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+/* PORTFOLIO VIDEO */
+
+#portfolioVideo {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* ========================================
+   PURPLE + BLACK THEME
+   Colour overrides only
+======================================== */
+
+/* MAIN BACKGROUND */
+body {
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(120, 50, 200, 0.18),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(90, 30, 150, 0.14),
+            transparent 35%
+        ),
+        #080510;
+}
+
+/* NAVBAR */
+.navbar {
+    background: rgba(10, 5, 20, 0.92);
+    border-bottom: 1px solid rgba(170, 100, 255, 0.25);
+    box-shadow: 0 5px 25px rgba(130, 60, 220, 0.08);
+}
+
+/* PURPLE TEXT */
+.logo span,
+.section-title h2 span,
+.small-text,
+.hero-content h1 span,
+.about-content h3 span,
+.about-detail-card h4,
+.skill-category h3,
+.education-content h4,
+.contact-item h4,
+.form-group label,
+.footer-logo span {
+    color: #bb86fc;
+}
+
+/* NAVIGATION */
+.nav-links a:hover,
+.nav-links a.active,
+.contact-item a:hover,
+.footer-links a:hover,
+.footer-social a:hover {
+    color: #c9a0ff;
+}
+
+/* NAVIGATION UNDERLINE */
+.nav-links a::after {
+    background: #bb86fc;
+    box-shadow: 0 0 8px rgba(187, 134, 252, 0.7);
+}
+
+/* SECTION HIGHLIGHTS */
+.about-content,
+.about-detail-card,
+.skill-card,
+.education-card,
+.certification-card,
+.project-card,
+.resume-card,
+.contact-info,
+.contact-form {
+    border-color: rgba(170, 100, 255, 0.22);
+}
+
+/* CARD HOVER */
+.about-content:hover,
+.about-detail-card:hover,
+.skill-card:hover,
+.education-card:hover,
+.certification-card:hover,
+.project-card:hover,
+.resume-card:hover {
+    border-color: rgba(187, 134, 252, 0.75);
+    box-shadow: 0 0 25px rgba(150, 80, 230, 0.16);
+}
+
+/* ICON BACKGROUNDS */
+.about-detail-card > span,
+.skill-icon,
+.education-icon,
+.certification-icon,
+.project-icon {
+    background: rgba(150, 80, 230, 0.09);
+    border-color: rgba(187, 134, 252, 0.3);
+}
+
+/* PRIMARY BUTTONS */
+.primary-btn,
+.contact-submit {
+    background: linear-gradient(135deg, #7137b8, #bb86fc);
+    border-color: rgba(187, 134, 252, 0.7);
+    box-shadow: 0 0 18px rgba(150, 80, 230, 0.2);
+}
+
+.primary-btn:hover,
+.contact-submit:hover {
+    box-shadow: 0 0 28px rgba(187, 134, 252, 0.4);
+}
+
+/* SECONDARY BUTTONS */
+.secondary-btn,
+.project-btn,
+.download-resume,
+.copy-email-btn {
+    color: #c9a0ff;
+    background: rgba(150, 80, 230, 0.06);
+    border-color: rgba(187, 134, 252, 0.45);
+}
+
+.secondary-btn:hover,
+.project-btn:hover,
+.download-resume:hover {
+    background: rgba(150, 80, 230, 0.18);
+    color: #ffffff;
+}
+
+/* PROJECT TAGS */
+.project-tech span,
+.education-year,
+.certification-type,
+.certification-status {
+    color: #c9a0ff;
+    background: rgba(150, 80, 230, 0.08);
+    border-color: rgba(187, 134, 252, 0.25);
+}
+
+/* PROJECT ROLE */
+.project-role {
+    border-left-color: #bb86fc;
+}
+
+.project-role strong {
+    color: #bb86fc;
+}
+
+/* FORM INPUTS */
+.form-group input,
+.form-group textarea {
+    border-color: rgba(187, 134, 252, 0.25);
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+#contactForm input:focus,
+#contactForm textarea:focus {
+    border-color: #bb86fc;
+    box-shadow: 0 0 15px rgba(187, 134, 252, 0.18);
+    background: rgba(150, 80, 230, 0.05);
+}
+
+/* FOOTER */
+.footer,
+.site-footer {
+    background: rgba(8, 4, 16, 0.97);
+    border-top-color: rgba(187, 134, 252, 0.22);
+}
+
+.site-footer::before {
+    background: #bb86fc;
+    box-shadow: 0 0 15px rgba(187, 134, 252, 0.8);
+}
+
+/* MODAL */
+.project-modal-content {
+    background: rgba(12, 6, 23, 0.98);
+    border-color: rgba(187, 134, 252, 0.5);
+    box-shadow: 0 0 30px rgba(150, 80, 230, 0.2);
+}
+
+.project-modal-close {
+    color: #bb86fc;
+    border-color: rgba(187, 134, 252, 0.4);
+    background: rgba(150, 80, 230, 0.08);
+}
+
+.project-modal-content h3,
+.project-modal-content h2,
+#modalProjectTech span {
+    color: #bb86fc;
+}
+
+/* MOBILE MENU */
+.menu-toggle {
+    color: #bb86fc;
+    border-color: rgba(187, 134, 252, 0.5);
+}
+
+.nav-links {
+    background: rgba(10, 5, 20, 0.97);
+}
+
+/* HERO ANIMATED BACKGROUND */
+.hero::before {
+    background-image:
+        linear-gradient(
+            rgba(187, 134, 252, 0.045) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(187, 134, 252, 0.045) 1px,
+            transparent 1px
+        );
+}
+
+.hero::after {
+    background: rgba(150, 80, 230, 0.07);
+}
+
+/* CHARACTER GIF GLOW */
+.sarugesh-portfolio-gif {
+    filter: drop-shadow(0 0 22px rgba(187, 134, 252, 0.3));
+}
+
+/* BACK TO TOP */
+.back-to-top {
+    color: #bb86fc;
+    border-color: rgba(187, 134, 252, 0.5);
+    background: rgba(12, 6, 23, 0.9);
+}
+
+.back-to-top:hover {
+    border-color: #bb86fc;
+    background: rgba(150, 80, 230, 0.18);
+    box-shadow: 0 0 20px rgba(187, 134, 252, 0.3);
+}
+
+/* TALK BUTTON */
+#talkButton {
+    background: linear-gradient(135deg, #7137b8, #bb86fc);
+}
+
+/* SPEECH AND VOICE INDICATOR */
+.character-speech {
+    border-color: rgba(187, 134, 252, 0.7);
+    box-shadow: 0 0 15px rgba(150, 80, 230, 0.2);
+}
+
+.talking-indicator span {
+    background: #bb86fc;
+}
 
